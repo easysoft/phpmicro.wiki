@@ -1,3 +1,7 @@
+## SAPI名称
+
+micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查，可以通过定义宏（TODO:用make参数来指定）来将micro返回的SAPI名称变为`"cli"`。
+
 ## SAPI函数
 
 注意：在micro主版本号1之前，以下函数的名称，签名等可能发生变化。
