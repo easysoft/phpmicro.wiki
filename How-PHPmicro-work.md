@@ -25,8 +25,6 @@ micro是一个自执行文件，类似于7z或者WinRAR的自解压程序。
 
 这个设计的目的是如果一个文本php代码或phar文件打开自身（无论是通过include、require还是fopen系列函数），它的行为应该与这个代码被cli执行一致。
 
-## SAPI名称
+## SAPI细节
 
-micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查，可以通过定义宏（TODO:用make参数来指定）来将micro返回的SAPI名称变为`"cli"`。
-
-## SAPI函数
+见[SAPI细节](../SAPI-interface-details)
