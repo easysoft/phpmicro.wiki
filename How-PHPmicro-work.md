@@ -27,4 +27,4 @@ micro是一个自执行文件，类似于7z或者WinRAR的自解压程序。
 
 ## SAPI细节
 
-见[SAPI细节](../SAPI-interface-details)
+见[SAPI细节](SAPI-interface-details)
