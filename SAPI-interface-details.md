@@ -1,3 +1,10 @@
+- [SAPI名称](#SAPI名称)
+- [SAPI函数](#SAPI函数)
+  * [micro_version() : array](#micro_version--array)
+  * [micro_get_sfx_filesize() : int](#micro_get_sfx_filesize--int)
+  * [micro_get_self_filename() : string](#micro_get_self_filename--string)
+  * [micro_open_self() : ?resource](#micro_open_self--resource)
+
 ## SAPI名称
 
 micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查，可以通过定义宏（TODO:用make参数来指定）来将micro返回的SAPI名称变为`"cli"`。
