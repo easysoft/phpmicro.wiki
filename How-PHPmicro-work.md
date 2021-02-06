@@ -17,7 +17,7 @@ micro是一个自执行文件，类似于7z或者WinRAR的自解压程序。
 
 大多数全局变量遵循cli的工作模式。较为特殊的有
 
- - PHP_BINARY： 如果不进行INI配置（配置方法下面提到），PHP_BINARY变量被设置为空字符串`""`；否则为INI配置的值
+ - PHP_BINARY： 如果不进行INI配置（见[INI Settings](INI-settings)），PHP_BINARY变量被设置为空字符串`""`；否则为INI配置的值
 
 ## 文件流
 
