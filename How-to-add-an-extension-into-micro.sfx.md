@@ -50,7 +50,7 @@ git clone --depth 1 --branch v4.6.2 https://github.com/swoole/swoole-src ext/swo
 
 对于许多需要HAVE_CONFIG_H才能构建的扩展，in-tree构建时不生成config.h而生成main/php_config.h
 
-以下提供了一种环节方案，以swoole v4.6.2 tag的代码为例
+以下提供了一种缓解方案，以swoole v4.6.2 tag的代码为例
 
 ```patch
 diff --git a/config.m4 b/config.m4
