@@ -139,3 +139,7 @@ extern zend_module_entry <扩展名>_module_entry;
 ```bash
 make -j`nproc`
 ```
+
+# 使用builder（WIP）
+
+TODO：使用builder来构建micro.sfx（通过dockerfile或者github actions）
