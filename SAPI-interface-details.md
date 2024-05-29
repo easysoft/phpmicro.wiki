@@ -60,3 +60,19 @@ micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查�
 #### 返回值
 
 当成功时，返回打开的带sfx头的自身的文件勾柄；失败时返回`FALSE`。
+
+
+### realloc_console() : void
+
+**Windows Only**
+
+重新分配控制台，开启了PHP Win32模式时，Windows下PHP不会分配控制台，这个函数可以重新分配控制台。
+用于GUI程序实现控制台之类的场景。
+
+#### 参数
+
+无
+
+#### 返回值
+
+无
