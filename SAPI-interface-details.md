@@ -62,7 +62,7 @@ micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查�
 当成功时，返回打开的带sfx头的自身的文件勾柄；失败时返回`FALSE`。
 
 
-### realloc_console() : void
+### realloc_console(bool $alloc = false) : void
 
 **Windows Only**
 
@@ -71,7 +71,7 @@ micro的SAPI名称应该是`"micro"`，如果PHP代码进行了SAPI名称检查�
 
 #### 参数
 
-无
+$alloc: 是否重新分配控制台。为true是重新分配一个控制台；false时附到父进程的控制台上。默认为false
 
 #### 返回值
 
